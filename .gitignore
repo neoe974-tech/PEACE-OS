@@ -1,0 +1,18 @@
+# Compiled objects and generated binaries
+*.o
+*.bin
+*.elf
+*.iso
+*.img
+*.qcow2
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Build output
+/build/
+/dist/
+/out/
